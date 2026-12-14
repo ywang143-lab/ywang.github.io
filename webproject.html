@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NYC Parks website Redesign | NYC Parks UX case study by Yijie Wang</title>
+    <meta
+      name="description"
+      content="How a search for a dog run in Queens changed my thinking about navigation. A study of the NYC Parks desktop redesign by Yijie (Jay) Wang at Pratt Institute."
+    >
+    <meta name="theme-color" content="#fafaf4">
+    <link rel="icon" href="mark.png" type="image/svg+xml">
+    <link rel="stylesheet" href="webproject_style.css">
+  </head>
+  <body id="top">
+    <a class="skip" href="#overview">Skip to the case study</a>
+
+    <!-- Site name and section links -->
+    <header class="mast">
+      <div class="wrap bar">
+        <a class="brand" href="../index.html" aria-label="Yijie Wang, portfolio home">
+          <img src="mark.png" alt="" width="36" height="36">
+          Yijie Wang
+        </a>
+        <button id="menu" aria-expanded="false" aria-controls="chapters">
+          Sections
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M1 5h14M1 11h14" stroke="currentColor" stroke-width="1.7"/>
+          </svg>
+        </button>
+        <nav id="chapters" aria-label="Case study">
+          <a href="#overview" aria-current="location">Overview</a>
+          <a href="#process">Process</a>
+          <a href="#findings">Findings</a>
+          <a href="#design">Design</a>
+          <a href="#reflection">Reflection</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <article>
+        <!-- Opening illustration, project details and my role -->
+        <section id="overview" class="wrap" aria-labelledby="title">
+          <div class="hero">
+            <div class="hero-copy">
+              <p class="kicker">NYC Parks <span>/</span> UX case study</p>
+              <h1 id="title">Website Redesign <br>For NYC Parks Website <br><em>change the way to navigate</em></h1>
+              <p class="standfirst">
+                In this test, five of us as group redesign this website base what people really needs.
+              </p>
+            </div>
+            <figure class="cover" id="fig1">
+              <img
+                src="queens.png"
+                alt="redesgined website page"
+                width="1402"
+                height="1122"
+                fetchpriority="high"
+              >
+              <figcaption><b>Figure 1</b> high-fidelity prototype of redesgined website page </figcaption>
+            </figure>
+          </div>
+          <dl class="metadata">
+            <div>
+              <dt>My role</dt>
+              <dd>UX research &amp; evaluation</dd>
+            </div>
+            <div>
+              <dt>Project</dt>
+              <dd>NYC Parks website redesign</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd>5 students at Pratt Institute</dd>
+            </div>
+            <div>
+              <dt>Timeline</dt>
+              <dd>Fall 2026</dd>
+            </div>
+          </dl>
+          <div class="story split intro">
+            <div>
+              <p class="label">The problem</p>
+              <h2>When “dog-friendly” isn’t specific enough</h2>
+            </div>
+            <div class="prose">
+              <p>
+                Imagine looking for a spot where your dog can play off leash. The detail that matters is the fence. Some parks have open areas where
+                dogs can go off leash at certain hours. A dog run is enclosed <a class="cite" href="#ref-311">(NYC311, n.d.)</a>.
+              </p>
+              <p>
+                Our team at Pratt set out to make the NYC Parks website easier to use for dog owners and families.
+                The site we reviewed had nine main categories, During our research, we found several problems with the existing NYC Parks website.
+
+For example, the Dog-Friendly Parks page has a long list of locations, but the map is on the Dog Events page instead.
+
+We also noticed problems with the search system. One participant was trying to plan an outing two weeks ahead, but the website returned events for that day.
+
+NYC Parks already provides the information people need. The problem is how people access it.
+
+We wanted to simplify the navigation, improve the search filters, and give people a way to find nearby parks directly from the homepage.
+              </p>
+              <p>
+                <strong>I moderated one usability test, took notes during two others, and reviewed all five
+                sessions.</strong> My job was to explain where people hesitated and recommend what to change. I
+                focused on the moment just before someone chose a menu.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Research and navigation decisions -->
+        <section id="process" class="section pale" aria-labelledby="process-h">
+          <div class="wrap story">
+            <div class="split">
+              <div>
+                <p class="label">Process</p>
+                <h2 id="process-h">How we chose the menu labels</h2>
+              </div>
+              <div class="prose">
+                <p>
+                  We started by asking parents and dog owners how they planned an outing. When we grouped similar
+                  interview notes, a pattern emerged. People rarely used the site to make plans, yet many were
+                  surprised by what it offered. One person looking two weeks ahead kept seeing events for that day
+                  
+                </p>
+                <p>
+                  That example changed what I looked for on the homepage. A list of popular events could fill the
+                  screen and still leave someone wondering what they could do near home next weekend. We needed a
+                  way to start with a place or a date.
+                </p>
+              </div>
+            </div>
+            <figure class="decision" id="table1">
+              <figcaption><b>Table 1</b> How research findings shaped the desktop prototype</figcaption>
+              <table aria-label="Evidence behind the navigation changes">
+                <thead>
+                  <tr>
+                    <th scope="col">Original label</th>
+                    <th scope="col">What we learned</th>
+                    <th scope="col">What we tried</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Facilities</th>
+                    <td>People grouped dog runs and playgrounds under both Parks and Facilities.</td>
+                    <td>Sports &amp; Recreation</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Events and Programs</th>
+                    <td>People weren’t sure whether to look for a recurring activity under Events or Programs.</td>
+                    <td>Things to Do</td>
+                  </tr>
+                  
+                </tbody>
+              </table>
+              <p class="credit">
+                A summary of our team’s navigation study 
+              </p>
+            </figure>
+            <div class="split aftertable">
+              <h3>Would a more specific label help?</h3>
+              <div class="prose">
+                <p>
+                  In a card sort, people grouped content into categories. The seven items we intended for
+                  <strong>Facilities</strong> landed there an average of 64% of the time. Our team tried
+                  <strong>Sports &amp; Recreation</strong>, the first change in <a href="#table1">Table 1</a>. I
+                  could see how that name might help someone looking for a tennis court. A dog run was a harder
+                  call.
+                </p>
+                <p>
+                  We also asked people to find items in a text-only menu, a method called tree testing. Finding
+                  events was relatively easy, but <strong>Calendar</strong> and <strong>Upcoming Events</strong>
+                  sounded interchangeable.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Usability tests and the first-choice chart -->
+        <section id="findings" class="section" aria-labelledby="findings-h">
+          <div class="wrap story">
+            <div class="split">
+              <div>
+                <p class="label">Usability testing</p>
+                <h2 id="findings-h">Two tasks, two ways to get there</h2>
+              </div>
+              <div class="prose">
+                <p>
+                  Our five participants explored the desktop wireframe in <a href="#fig2">Figure 2</a>. We asked
+                  them to talk through their choices as they found a dog run in Queens and looked for a holiday
+                  concert. I compared their first choices with the paths we had sketched for each task <a class="cite" href="#ref-notes">(INFO 643 Group 3, 2026)</a>.
+                </p>
+              </div>
+            </div>
+            <figure class="tested" id="fig2">
+              <div class="annotated">
+                <a class="zoom" href="tested.png" aria-label="Enlarge the tested homepage" data-title="The homepage we tested">
+                  <img
+                    src="tested.png"
+                    alt="The original prototype had seven navigation categories, a small map panel on the left, and featured events below a large park photograph placeholder."
+                    width="1150"
+                    height="1090"
+                    loading="lazy"
+                  >
+                  <span class="pin loc-a" aria-hidden="true">A</span>
+                  <span class="pin loc-b" aria-hidden="true">B</span>
+                  <span class="pin loc-c" aria-hidden="true">C</span>
+                  <span class="zoombadge">Enlarge</span>
+                </a>
+              </div>
+              <div class="callouts">
+                <h3>The homepage we tested</h3>
+                <p>
+                  <span>A</span>
+                  <strong>Start with an activity</strong>
+                  We expected people to open Sports &amp; Recreation, choose Dog Runs, then select Queens.
+                </p>
+                <p>
+                  <span>B</span>
+                  <strong>Start with a park</strong>
+                  The map panel showed amenities and upcoming events for one park.
+                </p>
+                <p>
+                  <span>C</span>
+                  <strong>Browse featured events</strong>
+                  Someone could spot a concert here without ever opening Things to Do.
+                </p>
+              </div>
+              <figcaption>
+                <b>Figure 2</b> A visitor could start with a category or a park. I annotated the team’s
+                low-fidelity homepage to show the choices we tested <a class="cite" href="#ref-wang">(Wang,
+                2026)</a>.
+              </figcaption>
+            </figure>
+            <div class="split findingcopy">
+              <h3>They found it. How certain were they?</h3>
+              <div class="prose">
+                <p>
+                  In my session, the participant pointed out how helpful it was to see separate information for
+                  small and large dogs. When I asked about the menu label, they explained that <strong>Sports &amp;
+                  Recreation</strong> had been a guess. In another session I documented, someone went straight to
+                  Dog Runs and still questioned why it belonged there.
+                </p>
+                <p>
+                  I went back through the notes to separate the first choice from the final result. <a href="#fig3">Figure 3</a> shows what a simple count of completed tasks would have missed.
+                </p>
+              </div>
+            </div>
+            <figure id="fig3" class="finding">
+              <div class="plot">
+                <div class="plot-title">
+                  <strong>3 <i>of</i> 5</strong>
+                  <p>participants looked in another menu first.</p>
+                </div>
+                <div class="plot-detail">
+                  <div class="markers" aria-hidden="true">
+                    <i></i><i></i><i></i><i class="unlit"></i><i class="unlit"></i>
+                  </div>
+                  <p>
+                    One person tried <strong>Things to Do</strong>, then <strong>Visit Parks</strong>, then
+                    <strong>Trees &amp; Nature</strong> before opening Sports &amp; Recreation. Another needed help
+                    finding the intended menu.
+                  </p>
+                </div>
+              </div>
+              <figcaption>
+                <b>Figure 3</b> Each marker represents one session. The three filled markers count detours on the
+                dog-run task. People could still finish after a detour.
+              </figcaption>
+            </figure>
+            <div class="split concerts">
+              <h3>The concert was already on the page</h3>
+              <div class="prose">
+                <p>
+                  In a session where I took notes, the participant opened Things to Do and spotted a featured
+                  holiday concert near the top. They said they would have searched for “holiday” if it hadn’t been
+                  there. I learned that a featured event can help someone finish while telling me very little about
+                  whether the filters work.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Revised wireframes and filter demonstration -->
+        <section id="design" class="section pale" aria-labelledby="design-h">
+          <div class="wrap story">
+            <div class="split">
+              <div>
+                <p class="label">Design outcome</p>
+                <h2 id="design-h">A second way to find a dog run</h2>
+              </div>
+              <div class="prose">
+                <p>
+                  One participant suggested going back to <strong>Facilities</strong>. I recommended testing that
+                  label again. But our card sort had already shown how easily a dog run could fit under Parks, too.
+                  Changing the name alone might leave the same people guessing <a class="cite" href="#ref-wang">(Wang, 2026)</a>.
+                </p>
+                <p>
+                  The second wireframes gave visitors another way in. <strong>Sports &amp; Recreation stayed in the
+                  menu.</strong> The homepage added a dog-friendly filter beside the map and a direct link to find a
+                  dog run. Explore the three views in <a href="#fig4">Figure 4</a> to see where the two tasks now
+                  begin.
+                </p>
+              </div>
+            </div>
+
+            <!-- Each button uses data-screen to select the matching view by ID. -->
+            <!-- <figure class="gallery" id="fig4">
+              <div class="switcher" role="group" aria-label="Choose a version two wireframe">
+                <button data-screen="home" aria-pressed="true">Homepage</button>
+                <button data-screen="sports" aria-pressed="false">Sports &amp; Recreation</button>
+                <button data-screen="things" aria-pressed="false">Things to Do</button>
+              </div>
+              <div class="views" aria-live="polite">
+                <div class="view" id="home">
+                  <a class="zoom" href="images/home.png" data-title="Version two · Homepage" aria-label="Enlarge the second homepage wireframe">
+                    <img
+                      src="images/home.png"
+                      alt="Find a Park includes a Dog-friendly Areas checkbox beside the map. Things to Do includes date and activity choices. A card below says Find a dog run near you."
+                      width="2160"
+                      height="1968"
+                      loading="lazy"
+                    >
+                    <span class="spot check1"></span>
+                    <span class="spot check2"></span>
+                    <span class="zoombadge">Enlarge</span>
+                  </a>
+                  <div class="viewnote">
+                    <h3>Two shortcuts for dog owners</h3>
+                    <p>
+                      The <strong>Dog-friendly Areas</strong> filter lets someone start with an amenity. The
+                      <strong>Find a dog run near you</strong> card uses the words in our task.
+                    </p>
+                    <p>I’d keep a permanent route in the filters. A featured card could disappear with the next round of seasonal content.</p>
+                  </div>
+                </div>
+                <div class="view" id="sports">
+                  <a class="zoom" href="images/sports.png" data-title="Version two · Sports &amp; Recreation" aria-label="Enlarge the facilities menu">
+                    <img
+                      src="images/sports.png"
+                      alt="Sports and Recreation opens a facilities search with borough or neighborhood and fourteen visible types of facilities. Dog Runs is not among the visible choices."
+                      width="2160"
+                      height="1170"
+                      loading="lazy"
+                    >
+                    <span class="spot check3"></span>
+                    <span class="zoombadge">Enlarge</span>
+                  </a>
+                  <div class="viewnote">
+                    <h3>Location comes first</h3>
+                    <p>Someone who knows they want Queens can choose a borough before choosing a facility.</p>
+                    <p>
+                      Dog Runs is still absent from the visible choices. The <strong>+10 more</strong> control leaves a
+                      visitor guessing what else is available.
+                    </p>
+                  </div>
+                </div>
+                <div class="view" id="things">
+                  <a class="zoom" href="images/things.png" data-title="Version two · Things to Do" aria-label="Enlarge the event menu">
+                    <img
+                      src="images/things.png"
+                      alt="The Things to Do menu puts borough, neighborhood, park, age, time and date filters beside the weekly featured events."
+                      width="2160"
+                      height="1170"
+                      loading="lazy"
+                    >
+                    <span class="spot check4"></span>
+                    <span class="zoombadge">Enlarge</span>
+                  </a>
+                  <div class="viewnote">
+                    <h3>Plan beyond this week</h3>
+                    <p>People can choose a borough, narrow it to a neighborhood and set a date alongside the featured events.</p>
+                    <p>
+                      That gives a parent planning two weeks ahead a way to skip this week’s listings. I’d test whether
+                      they can find concerts within <strong>Arts</strong>.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <figcaption>
+                <b>Figure 4</b> The revised homepage puts park and event searches side by side. The outlines mark
+                controls I would watch in a follow-up test. Wireframes by Harley Ungar <a class="cite" href="#ref-harley">(2026)</a>, annotated for this case study.
+              </figcaption>
+            </figure> -->
+            <div class="split maps">
+              <h3>How much space should the map take?</h3>
+              <div class="prose">
+                <p>
+                  In the session I led, the participant wanted to expand the map to fill the screen. In another
+                  session, someone wanted to minimize it. I recommended both controls. The second wireframe gives
+                  the map a fixed spot next to the filters. I’d still want to see what happens when someone needs
+                  more room to compare locations.
+                </p>
+              </div>
+            </div>
+            <div class="split nextidea">
+              <div>
+                <p class="label">Follow-up concept</p>
+                <h3>Could I search for a fenced run?</h3>
+              </div>
+              <div class="prose">
+                <p>
+                  The city directory lists dog runs and designated off-leash areas together <a class="cite" href="#ref-parks">(NYC Parks, n.d.)</a>. I’d give people who need a fence a way to say so before
+                  opening a result. Try the filter in <a href="#fig5">Figure 4</a> and watch which places stay on
+                  the list.
+                </p>
+              </div>
+            </div>
+
+            <!-- The filter keeps list items marked data-type="run". -->
+            <figure class="experiment" id="fig5">
+              <div class="demo">
+                <div>
+                  <span class="small">Queens · Sample directory</span>
+                  <h3>Dog-friendly areas</h3>
+                  <label class="filter">
+                    <input id="fenced" type="checkbox" aria-controls="places">
+                    Show fenced dog runs only
+                  </label>
+                  <p id="count" role="status">Showing all 4 examples</p>
+                </div>
+                <ul id="places">
+                  <li data-type="area">
+                    <span>Queensbridge Park</span>
+                    <span>Off-leash area</span>
+                  </li>
+                  <li data-type="area">
+                    <span>Rainey Park</span>
+                    <span>Off-leash area</span>
+                  </li>
+                  <li data-type="run">
+                    <span>Sherry Park</span>
+                    <span>Dog run</span>
+                  </li>
+                  <li data-type="run">
+                    <span>Underbridge Playground</span>
+                    <span>Dog run</span>
+                  </li>
+                </ul>
+              </div>
+              <figcaption>
+                <b>Figure 5</b> A filter narrows four sample locations to two fenced runs. This is an untested
+                concept created for this case study with AI assistance. Location types come from <a class="cite" href="#ref-parks">NYC Parks (n.d.)</a>.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- Reflection and next steps -->
+        <section id="reflection" class="section" aria-labelledby="reflection-h">
+          <div class="wrap story split">
+            <div>
+              <p class="label">Reflection</p>
+              <h2 id="reflection-h">The question I’ll ask next time</h2>
+            </div>
+            <div class="prose">
+              <p>
+                Our team produced a desktop prototype and revised wireframes. In my presentation for stakeholders,
+                I put the routes people tried alongside the one we expected. That comparison made it clear why I
+                wanted to revisit a menu label even though people could finish the task.
+              </p>
+              <p>
+                One of the five participants had already seen our categories in the card sort. We don’t yet know
+                how the revised screens would work for a first-time visitor. Next, I’d recruit dog owners
+                unfamiliar with our design and ask them to find a fenced space in Queens without the featured
+                shortcut.
+              </p>
+              <p>
+                I’d compare the prototype menu with a version that also links to Dog Runs under Visit Parks. For
+                the concert task, I’d choose an event missing from the featured list. I’d record the first choice,
+                any backtracking and whether someone needed a hint.
+              </p>
+              <p class="ending">Before that first click, I’d pause and ask, <em>“What do you expect to find there?”</em></p>
+            </div>
+          </div>
+        </section>
+      </article>
+
+      <!-- References for the sources cited above -->
+      <section id="references" class="wrap story sources" aria-labelledby="ref-h">
+        <h2 id="ref-h">References</h2>
+        <ul>
+          <li id="ref-process">
+            Carbonaro, C., Naik, T., Sullivan, C., Ungar, H., &amp; Wang, Y. (2026). <cite>Redesign proposal
+            of NYC Parks &amp; Rec website</cite> [Class presentation]. Pratt Institute.
+          </li>
+          <li id="ref-study">
+            Carbonaro, C., Wang, Y., Ungar, H., Sullivan, C., &amp; Naik, T. (2026a). <cite>Qualitative study
+            for NYC Parks &amp; Recreation website</cite> [Unpublished course report]. Pratt Institute.
+          </li>
+          <li id="ref-proposal">
+            Carbonaro, C., Wang, Y., Ungar, H., Sullivan, C., &amp; Naik, T. (2026b). <cite>Redesigning
+            aspects of the NYC Department of Parks &amp; Recreation website</cite> [Unpublished project
+            proposal]. Pratt Institute.
+          </li>
+          <li id="ref-notes">
+            INFO 643 Group 3. (2026). <cite>Deliverable 6</cite> [Unpublished usability testing protocol and
+            session notes]. Pratt Institute.
+          </li>
+          <li id="ref-311">
+            NYC311. (n.d.). <cite>Unleashed dog</cite>. City of New York. <a aria-label="NYC311 guidance about dog runs and off-leash areas" href="https://portal.311.nyc.gov/article/?kanumber=KA-01051">https://portal.311.nyc.gov/article/?kanumber=KA-01051</a>
+          </li>
+          <li id="ref-parks">
+            NYC Parks. (n.d.). <cite>Dog-friendly areas</cite>. Retrieved December 13, 2026, from <a aria-label="NYC Parks directory of dog runs and off-leash areas" href="https://nycgovparks.org/facilities/dogareas">https://nycgovparks.org/facilities/dogareas</a>
+          </li>
+          <li id="ref-harley">
+            Ungar, H. (2026). <cite>Home page, sports and rec, and things to do</cite> (Version 2) [Desktop
+            wireframes]. Pratt Institute.
+          </li>
+          <li id="ref-wang">
+            Wang, Y. (2026). <cite>Redesign website of NYC Parks</cite> [Low-fidelity prototype evaluation
+            presentation]. Pratt Institute.
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <strong>Yijie (Jay) Wang</strong>
+          <span>Pratt Institute · INFO 643 · Fall 2026</span>
+        </div>
+        <div class="return-links">
+          <a href="../index.html">Back to portfolio</a>
+          <a href="#top">Back to top</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- An enlarged wireframe appears here when someone selects an image. -->
+    <dialog aria-labelledby="expand-title" id="expand">
+      <div class="tools">
+        <strong id="expand-title">Wireframe</strong>
+        <div>
+          <button type="button" id="scale">Zoom in</button>
+          <button id="close">Close</button>
+        </div>
+      </div>
+      <div class="canvas" tabindex="0" aria-label="Enlarged prototype">
+        <img alt="">
+      </div>
+    </dialog>
+
+    <!-- JavaScript for the navigation, wireframe viewer and sample filter -->
+    <script>
+      const one = selector => document.querySelector(selector);
+      const all = selector => Array.from(document.querySelectorAll(selector));
+
+      // Open and close the section menu on small screens.
+      const nav = one('#chapters');
+      const menu = one('#menu');
+      function showMenu(open) {
+        nav.classList.toggle('open', open);
+        menu.setAttribute('aria-expanded', String(open));
+      }
+      menu.addEventListener('click', () => showMenu(!nav.classList.contains('open')));
+      document.addEventListener('click', event => {
+        if (!menu.contains(event.target)) showMenu(false);
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && nav.classList.contains('open')) {
+          showMenu(false);
+          menu.focus();
+        }
+      });
+
+      // Highlight the current section while scrolling.
+      const links = all('#chapters a');
+      const chapters = links.map(a => one(a.hash));
+      function highlight() {
+        let current = 0;
+        for (let i = 0; i < chapters.length; i++) {
+          if (chapters[i].getBoundingClientRect().top < innerHeight * .34) current = i;
+        }
+        links.forEach((a, i) => {
+          if (i === current) a.setAttribute('aria-current','location');
+          else a.removeAttribute('aria-current');
+        });
+      }
+      addEventListener('scroll', highlight, { passive: true });
+      addEventListener('resize', highlight);
+      highlight();
+
+      // Switch between the three wireframes in Figure 4.
+      const choices = all('[data-screen]');
+      function selectScreen(id) {
+        choices.forEach(button => {
+          const active = button.dataset.screen === id;
+          button.setAttribute('aria-pressed', String(active));
+          button.setAttribute('aria-controls', button.dataset.screen);
+          document.getElementById(button.dataset.screen).hidden = !active;
+        });
+      }
+      choices.forEach(button => button.addEventListener('click', () => selectScreen(button.dataset.screen)));
+      selectScreen('home');
+
+      // Open, zoom and close the wireframe viewer.
+      const viewer = one('#expand');
+      const canvas = one('.canvas');
+      const large = one('.canvas img');
+      const scale = one('#scale');
+      function setScale(expanded) {
+        canvas.classList.toggle('full', expanded);
+        scale.textContent = expanded ? 'Fit image' : 'Zoom in';
+        canvas.scrollTo(0, 0);
+      }
+      all('.zoom').forEach(link => link.addEventListener('click', event => {
+        if (typeof viewer.showModal !== 'function' || event.metaKey || event.ctrlKey || event.shiftKey) return;
+        event.preventDefault();
+        one('#expand-title').textContent = link.dataset.title;
+        large.src = link.href;
+        large.alt = link.querySelector('img').alt;
+        viewer.showModal();
+        setScale(false);
+      }));
+      scale.addEventListener('click', () => setScale(!canvas.classList.contains('full')));
+      large.addEventListener('click', event => {
+        const bounds = large.getBoundingClientRect();
+        const ratio = large.naturalWidth / large.naturalHeight;
+        const w = Math.min(bounds.width,bounds.height * ratio);
+        const h = w / ratio;
+        const x = (event.clientX - bounds.left - (bounds.width - w) / 2) / w;
+        const y = (event.clientY - bounds.top - (bounds.height - h) / 2) / h;
+        const expand = !canvas.classList.contains('full');
+        setScale(expand);
+        if (expand) canvas.scrollTo(x * large.clientWidth - canvas.clientWidth/2, y * large.clientHeight - canvas.clientHeight/2);
+      });
+      one('#close').addEventListener('click', () => viewer.close());
+      viewer.addEventListener('click', event => {
+        if (event.target === viewer) viewer.close();
+      });
+
+      // Update the sample directory in Figure 5.
+      const box = one('#fenced');
+      function updatePlaces() {
+        all('#places li').forEach(item => {
+          item.hidden = box.checked && item.dataset.type !== 'run';
+        });
+        one('#count').textContent = box.checked ? 'Showing 2 of 4 examples' : 'Showing all 4 examples';
+      }
+      box.addEventListener('change', updatePlaces);
+      updatePlaces();
+    </script>
+  </body>
+</html>
