@@ -1,173 +1,249 @@
-body{
-    background-color: black;
-    margin: 0;
-    padding: 2em;
-    font-family: Arial, sans-serif;
-    display: flex;
-flex-direction: column;
-min-height: 100vh;
-box-sizing: border-box;
+/* Portfolio styles. NYC-Parks/style.css applies only to the case study. */
+:root {
+    --mono: "Courier New", Courier, monospace;
+    --paper: #f6f6f4;
+    --accent: wheat;
+    --rule: #484848;
+    --gutter: clamp(1.25rem, 5.9vw, 6.5rem);
 }
 
-.navigation{
-    margin-top: 1.75em;
-    margin-bottom: 1.75em;
-    text-align: left;
-    font-family: 'Courier New', Courier, monospace;
-    font-size: 2em;
-}
-.link-item{
-    color: white;
-    text-decoration: none;
-    padding: 0.5em;
-}
-.link-item:hover{
-    background-color: white;
-    color: black;
-}
-.row{
-    display: flex;
-    margin: auto;
-    width: 100%;
-    justify-content: center;
-    gap: 2em;
-}
-.column-left{
-    width: 40vw;
-    min-width: 0;
-}
-.column-right{
-    width: 40vw;
-    min-width: 0;
-}
-.project-photo{
-    width: 100%;
-    height: 400px;
-    object-fit: contain;
-    display: block;
-    background-color: white;
-}
-.main-title{
-    font-size: 1.5em;
-    text-align: left;
-    margin-bottom: 0.5em;
-}
-h3{
-    color: aliceblue;
-}
-p{
-    color: wheat;
-    font-size: 1em;
-}
-figure{
-    margin: 0;
-}
-.footer{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+* { box-sizing: border-box; }
+body {
     background-color: black;
-    padding:2em;
-    margin-top: auto;
-}
-.footer a{
-    color: white;
-    text-decoration: none;
-}
-.news-container{
-    width: 80vw;
-    margin: 0 auto;
-    color: white;
-    padding-top: 2em;
-}
-.news-row{
+    color: var(--paper);
+    margin: 0;
+    padding: 0 var(--gutter);
+    font-family: Arial, sans-serif;
     display: flex;
-    border-top: 1px solid whitesmoke;
-    padding: 2em 0; 
-    /* only in top and bottom */
+    flex-direction: column;
+    min-height: 100vh;
+    line-height: 1.5;
 }
-.news-date{
-    width: 25%;
+
+header, main, .footer {
+    margin-inline: auto;
+    width: 100%;
+    max-width: 1400px;
 }
-.news-content{
-    width: 75%;
+
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { line-height: 1.1; }
+h1 {
+    font-size: clamp(3.3rem, 6.25vw, 6.25rem);
+    letter-spacing: -.065em;
 }
-.news-date p{
-    margin-top: 0;
+h2 { font-size: clamp(1.65rem, 2.4vw, 2.6rem); letter-spacing: -.04em; }
+h3 { color: aliceblue; }
+p { color: var(--accent); }
+a { color: inherit; text-underline-offset: .21em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+::selection { background: var(--accent); color: black; }
+
+/* Shared navigation */
+.skip {
+    position: absolute;
+    top: -6rem;
+    left: 1rem;
+    background: white;
+    color: black;
+    padding: .6rem 1rem;
 }
-.news-content h2{
-    margin-top: 0;
-}
-.news-content li{
-    color: wheat;
-    font-size: 1em;
-    line-height: 1.8em;
-}
-.contact-container{
-    width: 80vw;
-    margin: 0 auto;
-    color: white;
-    padding-top: 2em;
-}
-.contact-title{
-    font-size: 5em;
-    margin: 0 0 0.5em;
-    color: white;
-}
-.contact-row{
+.skip:focus { top: 1rem; }
+.navigation, .nav-pages {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    border-top: 1px solid whitesmoke;
-    padding: 1em 0;
 }
-.contact-row a{
+.navigation {
+    justify-content: space-between;
+    font-family: var(--mono);
+    font-size: clamp(1.05rem, 1.6vw, 1.55rem);
+    letter-spacing: -.045em;
+    padding-block: clamp(1.35rem, 2.4vw, 2.75rem);
+    border-bottom: 1px solid var(--rule);
+}
+.navigation > .link-item {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-left: -.34em;
+    letter-spacing: -.065em;
+}
+.nav-pages { gap: clamp(.6rem, 1.9vw, 2.2rem); margin-right: -.4em; }
+.link-item {
     color: white;
     text-decoration: none;
+    padding: .2em .4em;
 }
-.contact-row a:hover{
+.link-item[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: .35em;
+    text-decoration-color: var(--accent);
+}
+.link-item:hover, .contact-row a:hover, .footer a:hover {
     background-color: white;
     color: black;
+    text-decoration: none;
 }
-.about-container{
-    width: 80vw;
-    margin: 0 auto;
+
+/* Project 05 */
+.row {
+    display: grid;
+    grid-template-columns: 44% 51%;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: clamp(2.25rem, 3.7vw, 4.5rem);
+    text-decoration: none;
+}
+.column-left, .column-right { min-width: 0; }
+.project-label {
+    font: 400 .95rem/1.45 var(--mono);
+    letter-spacing: -.02em;
+    color: #bfbfba;
+}
+.parks-link h1 {
+    font-size: clamp(3.45rem, 7.3vw, 7.5rem);
+    letter-spacing: -.073em;
+    line-height: 1.04;
+    margin: .17em 0;
+}
+.discipline {
+    font: 400 clamp(1.05rem, 1.52vw, 1.5rem)/1.45 var(--mono);
+    letter-spacing: -.04em;
+}
+.summary {
+    color: #e2e1dd;
+    font-size: clamp(1.08rem, 1.48vw, 1.45rem);
+    line-height: 1.5;
+    letter-spacing: -.02em;
+    margin: 1.35em 0 1.65em;
+    max-width: 36ch;
+    text-wrap: pretty;
+}
+.read-link {
+    font: 400 clamp(1rem, 1.26vw, 1.23rem)/1.4 var(--mono);
+    color: black;
+    border: 1px solid white;
+    display: inline-block;
+    background-color: white;
+    padding: .64em 1em;
+}
+.project-photo { width: 100%; height: auto; display: block; }
+.parks-link:hover .read-link, .parks-link:focus-visible .read-link {
+    background: black;
     color: white;
-    padding-top: 2em;
 }
-.about-title{
-    font-size: 5em;
-	margin: 0;
-	margin-bottom: 0.5em;
-	color: white;
+
+/* Earlier projects keep the two-column structure and switch to one column on phones. */
+.other-work {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 4%;
+    margin-bottom: clamp(2rem, 4vw, 5rem);
 }
-.about-row{
+.work {
+    border-top: 1px solid var(--rule);
+    padding-block: clamp(1.6rem, 2.2vw, 2.8rem);
+}
+.main-title {
+    font-size: clamp(1.55rem, 2.4vw, 2.45rem);
+    font-weight: 600;
+    color: aliceblue;
+    margin: .45em 0 .28em;
+}
+.work > p:last-child { font-size: 1.06rem; }
+
+/* About, News and Contact */
+.news-container, .contact-container, .about-container {
+    padding-block: clamp(3rem, 5.5vw, 6.5rem);
+    color: white;
+}
+main > h1 { margin-bottom: .28em; }
+.about-container > h2 { margin: .8em 0 .45em; }
+.news-container > p, .contact-container > p, .about-container > p {
+    font-size: clamp(1.1rem, 1.47vw, 1.4rem);
+    max-width: 62ch;
+    line-height: 1.52;
+}
+.news-row, .about-row, .contact-row {
+    display: grid;
+    grid-template-columns: 26% 1fr;
+    gap: 2rem;
+    border-top: 1px solid var(--rule);
+    padding: 2.1rem 0;
+}
+.news-row:first-of-type, .about-row:first-of-type, .contact-row:first-of-type {
+    margin-top: 3rem;
+}
+.news-date p, .about-label h3, .contact-row h3 {
+    font: 400 clamp(1.05rem, 1.4vw, 1.4rem)/1.4 var(--mono);
+    color: var(--accent);
+}
+.news-content, .about-content {
+    max-width: 46rem;
+    line-height: 1.62;
+    font-size: 1.1rem;
+}
+.news-content h2 { margin-bottom: .65em; line-height: 1.15; }
+.news-content h2 a:hover { color: var(--accent); }
+.news-content p + p { margin-top: 1rem; color: #ededed; }
+.news-content li, .about-content li { color: var(--accent); }
+.news-content ol { margin-bottom: 0; }
+.contact-row {
+    align-items: center;
+    padding-block: 1.4rem;
+}
+.contact-row a {
+    justify-self: end;
+    text-decoration: none;
+    font-size: clamp(1.12rem, 2vw, 1.85rem);
+    letter-spacing: -.03em;
+    overflow-wrap: anywhere;
+}
+.about-content table { border-collapse: collapse; }
+.about-content th { text-align: left; padding-right: 2em; vertical-align: top; }
+.about-content td { color: var(--accent); padding-bottom: .45rem; }
+.about-content ul { margin-block: 0; padding-left: 1.15rem; }
+#work-list { list-style-type: square; }
+#work-list h3 { font-size: 1.25rem; margin-bottom: .45rem; }
+#work-list li + li { margin-top: 1.65rem; }
+
+/* Footer */
+.footer {
     display: flex;
-    padding: 2em 0;
-    border-top: 1px solid whitesmoke;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.4rem;
+    border-top: 1px solid var(--rule);
+    padding-block: 2rem 3rem;
+    margin-top: auto;
+    font-size: 1rem;
 }
-.about-label{
-    width: 25%;
+.footer-right { display: flex; flex-wrap: wrap; gap: .75rem 2rem; }
+.footer a { color: white; text-decoration: none; }
+
+/* Mobile layout */
+@media (max-width: 850px) {
+    .row { grid-template-columns: 46% 50%; }
+    .summary { font-size: 1.05rem; margin: 1rem 0 1.25rem; }
+    .footer-right { flex-direction: column; gap: .5rem; }
+    .about-row, .news-row { grid-template-columns: 1fr; gap: 1.1rem; }
 }
-.about-content{
-    width: 75%;
-}
-.about-content th{
-    text-align: left;
-    padding-right: 2em;
-    padding-bottom: 0.5em;
-}
-.about-content td{
-    color: wheat;
-    padding-bottom: 0.5em;
-}
-.about-content li{
-    color: wheat;
-    font-size: 1em;
-    line-height: 1.8em;
-}
-#work-list{
-    list-style-type: square;
-    padding: 0;
-    margin: 0;
+@media (max-width: 680px) {
+    .navigation { flex-direction: column; align-items: flex-start; gap: .75rem; }
+    .navigation > .link-item { font-size: 1.4rem; }
+    .nav-pages {
+        width: calc(100% + .8em);
+        margin-inline: -.4em;
+        gap: 0;
+        justify-content: space-between;
+        font-size: clamp(.89rem, 4.1vw, 1.06rem);
+    }
+    .row { grid-template-columns: 1fr; gap: 1.8rem; padding-block: 2rem; }
+    .parks-link h1 { font-size: clamp(3.2rem, 14.6vw, 5.2rem); }
+    .summary { max-width: 39ch; }
+    .other-work { grid-template-columns: 1fr; }
+    .contact-row { grid-template-columns: 1fr; gap: .4rem; }
+    .contact-row a { justify-self: start; }
+    .about-content th { padding-right: 1rem; }
+    .about-content, .news-content { font-size: 1rem; }
+    .footer { flex-direction: column; }
 }

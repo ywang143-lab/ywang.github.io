@@ -1,62 +1,77 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>Jay's Portfolio | Home</title>
-        <meta name="description" content="Jay's Portfolio Website.">
-        <link rel="stylesheet" type="text/css" href="style.css">
-    </head>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="theme-color" content="#000000">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jay's Portfolio | Home</title>
+    <meta name="description" content="Yijie Wang’s graphic design, motion and UX work, featuring a usability study of the NYC Parks website.">
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header>
+      <nav class="navigation" aria-label="Portfolio">
+        <a class="link-item" href="index.html">Yijie Wang</a>
+        <div class="nav-pages">
+          <a class="link-item" href="index.html" aria-current="page">Project</a>
+          <a class="link-item" href="news.html">News</a>
+          <a class="link-item" href="contact.html">Contact</a>
+          <a class="link-item" href="about.html">About</a>
+        </div>
+      </nav>
+    </header>
 
-    <body>
-        <div class="navigation">
-            <a class="link-item" href="index.html">Yijie Wang</a>
-            <a class="link-item" href="index.html">Project</a>
-            <a class="link-item" href="news.html">News</a>
-            <a class="link-item" href="contact.html">Contact</a>
-            <a class="link-item" href="about.html">About</a>
+    <main id="content">
+      <!-- Project 05. The case study has its own stylesheet in NYC-Parks. -->
+      <a class="row parks-link" href="NYC-Parks/index.html" aria-label="Read the NYC Parks case study">
+        <div class="column-left">
+          <p class="project-label">Project 05, 2026</p>
+          <h1>NYC Parks</h1>
+          <p class="discipline">UX Design / UX Research</p>
+          <p class="summary">Where would you look for a dog run in Queens? I compared the routes five people took with the one our team had in mind.</p>
+          <span class="read-link">Read case study</span>
         </div>
+        <figure class="column-right">
+          <img class="project-photo" src="NYC-Parks/images/queens.png" width="1402" height="1122"
+               alt="A dog leaps after a ball in a park overlooking the New York skyline.">
+        </figure>
+      </a>
 
-        <div class="row">
-            <div class = "column-left">
-                <figure>
-                    <img class="project-photo" src="project-01.gif" alt="Project 01 Animation">            
-                </figure>
-                    <h3 class="main-title">Project 01, 2026</h3>
-                    <p> Graphic Design</p>
-            </div> 
-            <div class = "column-right">
-                <figure>
-                    <img class="project-photo" src="project-02.gif" alt="Project 02 Animation">            
-                </figure>
-                    <h3 class="main-title">Project 02, 2026</h3>
-                    <p> Motion</p>
-            </div> 
-        </div>
-        <div class="row">
-            <div class = "column-left">
-                <figure>
-                    <img class="project-photo" src="project-03.gif" alt="Project 01 Animation">            
-                </figure>
-                    <h3 class="main-title">Project 03, 2024</h3>
-                    <p> Motion</p>
-        </div> 
-            <div class = "column-right">
-                <figure>
-                    <img class="project-photo" src="project-04.gif" alt="Project 02 Animation">            
-                </figure>
-                    <h3 class="main-title">Project 04, 2023</h3>
-                    <p> Booklet</p>
-        </div>
-    </div>
-            <div class="footer">
-                <div class="footer-left">
-                    <p> New York, New York</p>
-                </div>
-            <div class="footer-right">
-                <a href="mailto:ywang143@pratt.edu">ywang143@pratt.edu</a>
-                <p> Phone: 347-934-7793</p>
-                <p> Instagram</p>
-            </div>
-        </div>
-    </body>
+      <!-- Earlier projects are text-only entries. -->
+      <section class="other-work" aria-label="Earlier projects">
+        <article class="work">
+          <p class="project-label">Project 01, 2026</p>
+          <h2 class="main-title">Fish illustrations</h2>
+          <p>Graphic Design</p>
+        </article>
+        <article class="work">
+          <p class="project-label">Project 02, 2026</p>
+          <h2 class="main-title">Roosevelt Island Tramway</h2>
+          <p>Motion</p>
+        </article>
+        <article class="work">
+          <p class="project-label">Project 03, 2024</p>
+          <h2 class="main-title">GIVE² with Bombas</h2>
+          <p>Motion</p>
+        </article>
+        <article class="work">
+          <p class="project-label">Project 04, 2023</p>
+          <h2 class="main-title">Privacy in Digital Space</h2>
+          <p>Booklet</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">
+        <p>New York, New York</p>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:ywang143@pratt.edu">ywang143@pratt.edu</a>
+        <a href="tel:+13479347798">+1 347-934-7798</a>
+        <a href="https://www.instagram.com/yijie5342/">Instagram</a>
+      </div>
+    </footer>
+  </body>
 </html>
